@@ -46,7 +46,7 @@ The implementation of an F5 integration has taken three main deliverables. We ha
 
 ![manage resource](https://assets.ntcacdn.net/f5-wiki/manage-resource.png)
 
-2. Find the two Netacea irules in the ‘Available' list, move the relevant irule to the 'Enabled’ box, and set the desired priority. We recommend the highest priority where conflict will not occur.
+2. Find the two Netacea iRules in the ‘Available' list, move the relevant irule to the 'Enabled’ box, and set the desired priority. We recommend the highest priority where conflict will not occur.
 
 ![netacea resources](https://assets.ntcacdn.net/f5-wiki/netacea-resources.png)
 
