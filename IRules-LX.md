@@ -31,6 +31,22 @@ The implementation of an F5 integration has taken three main deliverables. We ha
 
 ![upload](https://assets.ntcacdn.net/f5-wiki/upload.png)
 
+## Installing f5-nodejs module
+
+The nodejs library for iRules LX is NOT published to [NPM] (https://www.npmjs.com), and only resides on the F5 BIG-IP system. You can find further information on the f5 website [here](https://support.f5.com/csp/article/K16221101), as well as on [NPM] (https://www.npmjs.com/package/f5-nodejs)
+
+Due to this fact, a few short steps are required to ensure the workspace works as expected. 
+
+* SSH onto your f5 node via a terminal
+
+* change into the directory that your workspace resides. e.g. `/var/ilx/workspaces/Common/your_module_name_here/extensions/netacea`
+
+* Once you are inside the netacea module make a directory named node_modules e.g. `mkdir node_modules`
+
+* Change into your newly created node_modules directory and unzip the f5-nodejs files by running command `tar -xvzf /usr/share/packages/nodejs/f5-nodejs-6.tgz`
+
+This will install the f5-nodejs module into the desired node_module folder which can now be viewed on the f5 console.
+
 ## Activate plugin
 
 1. From the LX workspaces view - click the ‘LX Plugins’ tab, and then the ‘Create’ button
